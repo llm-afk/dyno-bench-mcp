@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dyno-bench-mcp"
+version = "0.1.0"
+description = "Read-only Windows motor dynamometer commissioning and experiment replay via MCP"
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.10,<2", "pyserial>=3.5,<4"]
+readme = "README.md"
+
+[project.scripts]
+dyno-bench-mcp = "dyno_bench_mcp.server:main"
+
+[tool.setuptools]
+packages = ["dyno_bench_mcp"]
